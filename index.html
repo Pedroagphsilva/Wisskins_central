@@ -204,18 +204,6 @@ body {
   background: var(--green-dim);
 }
 
-.nav-badge {
-  margin-left: auto;
-  background: var(--green);
-  color: #000;
-  font-size: 9px;
-  font-weight: 700;
-  padding: 2px 5px;
-  border-radius: 10px;
-  min-width: 18px;
-  text-align: center;
-}
-
 .sidebar-divider {
   height: 1px;
   background: var(--border);
@@ -314,25 +302,19 @@ body {
   transition: border-color 0.2s;
 }
 
-.stat-card:hover {
-  border-color: var(--border2);
-}
+.stat-card:hover { border-color: var(--border2); }
 
 .stat-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
+  top: 0; left: 0; right: 0;
   height: 2px;
 }
 
 .stat-card.green::before { background: var(--green); }
 .stat-card.teal::before { background: var(--teal); }
 .stat-card.amber::before { background: var(--amber); }
-.stat-card.red::before { background: var(--red); }
 .stat-card.blue::before { background: var(--blue); }
-.stat-card.purple::before { background: var(--purple); }
 
 .stat-label {
   font-size: 11px;
@@ -352,13 +334,7 @@ body {
   font-family: 'JetBrains Mono', monospace;
 }
 
-.stat-delta {
-  font-size: 11px;
-  color: var(--muted);
-}
-
-.stat-delta.up { color: var(--green); }
-.stat-delta.down { color: var(--red); }
+.stat-delta { font-size: 11px; color: var(--muted); }
 
 /* ─── APPS GRID ─── */
 .apps-grid {
@@ -376,14 +352,6 @@ body {
   transition: all 0.2s;
   position: relative;
   overflow: hidden;
-}
-
-.app-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at top left, transparent 60%, rgba(34,197,94,0.03));
-  pointer-events: none;
 }
 
 .app-card:hover {
@@ -411,24 +379,11 @@ body {
 }
 
 .app-icon.green { background: var(--green-dim); border: 1px solid var(--green-mid); }
-.app-icon.teal { background: var(--teal-dim); border: 1px solid rgba(20,184,166,0.3); }
 .app-icon.amber { background: var(--amber-dim); border: 1px solid rgba(245,158,11,0.3); }
-.app-icon.blue { background: var(--blue-dim); border: 1px solid rgba(59,130,246,0.3); }
-.app-icon.purple { background: var(--purple-dim); border: 1px solid rgba(167,139,250,0.3); }
-.app-icon.red { background: var(--red-dim); border: 1px solid rgba(239,68,68,0.3); }
+.app-icon.blue  { background: var(--blue-dim);  border: 1px solid rgba(59,130,246,0.3); }
 
-.app-name {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text);
-  line-height: 1.2;
-}
-
-.app-tagline {
-  font-size: 11px;
-  color: var(--muted);
-  margin-top: 2px;
-}
+.app-name { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.2; }
+.app-tagline { font-size: 11px; color: var(--muted); margin-top: 2px; }
 
 .app-desc {
   font-size: 12px;
@@ -437,16 +392,9 @@ body {
   margin-bottom: 14px;
 }
 
-.app-stats {
-  display: flex;
-  gap: 12px;
-}
+.app-stats { display: flex; gap: 12px; }
 
-.app-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
+.app-stat { display: flex; flex-direction: column; gap: 2px; }
 
 .app-stat-val {
   font-size: 16px;
@@ -487,159 +435,6 @@ body {
   color: var(--green);
 }
 
-/* ─── ATIVIDADE ─── */
-.activity-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
-.activity-header {
-  padding: 14px 18px;
-  border-bottom: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.activity-title {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.activity-list {
-  max-height: 240px;
-  overflow-y: auto;
-}
-
-.activity-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 18px;
-  border-bottom: 1px solid var(--border);
-  font-size: 12px;
-  transition: background 0.12s;
-}
-
-.activity-item:last-child {
-  border-bottom: none;
-}
-
-.activity-item:hover {
-  background: var(--bg3);
-}
-
-.activity-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
-.activity-dot.green { background: var(--green); }
-.activity-dot.red { background: var(--red); }
-.activity-dot.amber { background: var(--amber); }
-.activity-dot.blue { background: var(--blue); }
-
-.activity-text {
-  flex: 1;
-  color: var(--text);
-}
-
-.activity-meta {
-  color: var(--muted);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px;
-}
-
-/* ─── CONFIG VIEW ─── */
-.config-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-.config-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
-}
-
-.config-card-title {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 4px;
-}
-
-.config-card-desc {
-  font-size: 11px;
-  color: var(--muted);
-  margin-bottom: 14px;
-  line-height: 1.5;
-}
-
-.field-group {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.field label {
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
-}
-
-.field input {
-  padding: 9px 12px;
-  background: var(--bg3);
-  border: 1px solid var(--border2);
-  border-radius: var(--radius-sm);
-  color: var(--text);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 12px;
-  outline: none;
-  transition: border-color 0.15s;
-}
-
-.field input:focus {
-  border-color: var(--green);
-}
-
-.save-btn {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 9px 16px;
-  margin-top: 12px;
-  background: var(--green);
-  border: none;
-  border-radius: var(--radius-sm);
-  color: #000;
-  font-size: 12px;
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.15s;
-}
-
-.save-btn:hover {
-  background: var(--green2);
-}
-
 /* ─── IFRAME VIEW ─── */
 .iframe-wrapper {
   background: var(--bg2);
@@ -670,20 +465,7 @@ body {
   color: var(--muted);
 }
 
-.iframe-breadcrumb .crumb-sep {
-  opacity: 0.3;
-}
-
-.iframe-breadcrumb .current {
-  color: var(--text);
-  font-weight: 500;
-}
-
-.iframe-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
+.iframe-breadcrumb .current { color: var(--text); font-weight: 500; }
 
 .iframe-close-btn {
   display: flex;
@@ -700,10 +482,7 @@ body {
   transition: all 0.15s;
 }
 
-.iframe-close-btn:hover {
-  border-color: var(--green);
-  color: var(--green);
-}
+.iframe-close-btn:hover { border-color: var(--green); color: var(--green); }
 
 .app-frame {
   width: 100%;
@@ -711,90 +490,6 @@ body {
   border: none;
   background: #000;
   min-height: 560px;
-}
-
-/* ─── LINK CARDS (apps externos) ─── */
-.link-notice {
-  background: var(--amber-dim);
-  border: 1px solid rgba(245,158,11,0.3);
-  border-radius: var(--radius-sm);
-  padding: 10px 14px;
-  font-size: 12px;
-  color: var(--amber);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 12px;
-}
-
-/* ─── TOAST ─── */
-#toast-wrap {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  z-index: 9999;
-  pointer-events: none;
-}
-
-.toast {
-  background: var(--bg3);
-  border: 1px solid var(--border2);
-  border-radius: var(--radius-sm);
-  padding: 10px 16px;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  animation: slideIn 0.25s ease;
-  pointer-events: auto;
-  max-width: 300px;
-}
-
-.toast.ok { border-color: var(--green); color: var(--green); }
-.toast.err { border-color: var(--red); color: var(--red); }
-.toast.info { border-color: var(--blue); color: var(--blue); }
-
-@keyframes slideIn {
-  from { opacity: 0; transform: translateX(20px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-
-/* ─── BUTTONS ─── */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border-radius: var(--radius-sm);
-  font-size: 12px;
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.15s;
-  border: 1px solid transparent;
-}
-
-.btn-ghost {
-  background: var(--bg3);
-  border-color: var(--border2);
-  color: var(--muted);
-}
-
-.btn-ghost:hover {
-  border-color: var(--green);
-  color: var(--green);
-}
-
-.btn-primary {
-  background: var(--green);
-  color: #000;
-}
-
-.btn-primary:hover {
-  background: var(--green2);
 }
 
 /* ─── OVERVIEW PANELS ─── */
@@ -816,9 +511,6 @@ body {
   font-weight: 600;
   color: var(--text);
   margin-bottom: 14px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
 }
 
 .tool-row {
@@ -839,8 +531,6 @@ body {
   color: var(--text);
   font-weight: 500;
 }
-
-.tool-emoji { font-size: 14px; }
 
 .tool-status {
   display: flex;
@@ -864,12 +554,6 @@ body {
   color: var(--red);
 }
 
-.tool-status.config {
-  background: var(--amber-dim);
-  border: 1px solid rgba(245,158,11,0.3);
-  color: var(--amber);
-}
-
 /* ─── QUICK ACCESS ─── */
 .quick-grid {
   background: var(--bg2);
@@ -878,18 +562,9 @@ body {
   padding: 18px;
 }
 
-.quick-title {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 14px;
-}
+.quick-title { font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
 
-.quick-btns {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
+.quick-btns { display: flex; flex-direction: column; gap: 6px; }
 
 .quick-item {
   display: flex;
@@ -924,72 +599,70 @@ body {
   flex-shrink: 0;
 }
 
-.quick-item-arrow {
-  margin-left: auto;
-  font-size: 10px;
-  opacity: 0.4;
-}
+.quick-item-arrow { margin-left: auto; font-size: 10px; opacity: 0.4; }
 
-/* ─── CONFIGURAÇÕES ─── */
-.config-full {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
-.config-tabs {
-  display: flex;
-  border-bottom: 1px solid var(--border);
-  background: var(--bg3);
-  padding: 0 1rem;
-}
-
-.config-tab {
-  padding: 12px 16px;
+/* ─── BUTTONS ─── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
   font-size: 12px;
+  font-family: 'Space Grotesk', sans-serif;
   font-weight: 500;
-  color: var(--muted);
   cursor: pointer;
-  border-bottom: 2px solid transparent;
   transition: all 0.15s;
-  margin-bottom: -1px;
+  border: 1px solid transparent;
 }
 
-.config-tab:hover { color: var(--text); }
-.config-tab.active { color: var(--green); border-bottom-color: var(--green); }
-
-.config-content {
-  padding: 20px;
-  display: none;
+.btn-ghost {
+  background: var(--bg3);
+  border-color: var(--border2);
+  color: var(--muted);
 }
 
-.config-content.active { display: block; }
+.btn-ghost:hover { border-color: var(--green); color: var(--green); }
 
-.url-preview {
+/* ─── TOAST ─── */
+#toast-wrap {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.toast {
   background: var(--bg3);
   border: 1px solid var(--border2);
   border-radius: var(--radius-sm);
-  padding: 9px 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px;
-  color: var(--green);
-  margin-top: 8px;
-  word-break: break-all;
+  padding: 10px 16px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: slideIn 0.25s ease;
+  pointer-events: auto;
+  max-width: 300px;
 }
 
-.config-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-bottom: 12px;
+.toast.ok  { border-color: var(--green); color: var(--green); }
+.toast.err { border-color: var(--red);   color: var(--red); }
+.toast.info{ border-color: var(--blue);  color: var(--blue); }
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
 }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
   .sidebar { width: 64px; }
   .nav-item .nav-text { display: none; }
-  .nav-badge { display: none; }
   .overview-grid { grid-template-columns: repeat(2, 1fr); }
   .apps-grid { grid-template-columns: 1fr 1fr; }
   .overview-row { grid-template-columns: 1fr; }
@@ -999,7 +672,6 @@ body {
   .main { padding: 1rem; }
   .overview-grid { grid-template-columns: 1fr 1fr; }
   .apps-grid { grid-template-columns: 1fr; }
-  .config-row { grid-template-columns: 1fr; }
   .topbar { padding: 0 1rem; }
 }
 </style>
@@ -1018,9 +690,9 @@ body {
   <div class="topbar-right">
     <div class="status-badge">
       <div class="dot"></div>
-      <span id="status-text">Sistema operacional</span>
+      <span>Sistema operacional</span>
     </div>
-    <button class="btn btn-ghost" onclick="showView('config')">⚙️ Config</button>
+    <button class="btn btn-ghost" onclick="refreshOverview()">↻ Atualizar</button>
   </div>
 </header>
 
@@ -1055,14 +727,6 @@ body {
 
     <div class="sidebar-divider"></div>
 
-    <div class="sidebar-section">
-      <div class="sidebar-label">Sistema</div>
-      <div class="nav-item" onclick="showView('config')" id="nav-config">
-        <div class="nav-icon">⚙️</div>
-        <span class="nav-text">Configurações</span>
-      </div>
-    </div>
-
     <div class="sidebar-footer">
       <button class="config-btn" onclick="toast('Versão 2.0 — Build Central', 'info')">
         <span>v2.0</span>
@@ -1085,7 +749,7 @@ body {
         <button class="btn btn-ghost" onclick="refreshOverview()">↻ Atualizar</button>
       </div>
 
-      <!-- MÉTRICAS RÁPIDAS -->
+      <!-- MÉTRICAS -->
       <div class="overview-grid">
         <div class="stat-card green">
           <div class="stat-label">Monitor Ativo</div>
@@ -1095,64 +759,39 @@ body {
         <div class="stat-card teal">
           <div class="stat-label">Membros Totais</div>
           <div class="stat-value" style="color:var(--teal)" id="stat-members">—</div>
-          <div class="stat-delta" id="stat-members-sub">Sincronizados</div>
+          <div class="stat-delta">Sincronizados</div>
         </div>
         <div class="stat-card amber">
           <div class="stat-label">Bot Remoção</div>
           <div class="stat-value" style="color:var(--amber)" id="stat-removed">—</div>
-          <div class="stat-delta" id="stat-removed-sub">Inativos detectados</div>
+          <div class="stat-delta">Inativos detectados</div>
         </div>
         <div class="stat-card blue">
           <div class="stat-label">Flow Bot</div>
           <div class="stat-value" style="color:var(--blue)" id="stat-flows">—</div>
-          <div class="stat-delta" id="stat-flows-sub">Fluxos ativos</div>
+          <div class="stat-delta">Fluxos ativos</div>
         </div>
       </div>
 
-      <!-- APPS + STATUS -->
+      <!-- STATUS + ACESSO RÁPIDO -->
       <div class="overview-row">
 
-        <!-- STATUS DAS FERRAMENTAS -->
         <div class="tools-status">
           <div class="tools-status-title">🔌 Status das Ferramentas</div>
           <div class="tool-row">
-            <div class="tool-name">
-              <span class="tool-emoji">👁️</span>
-              Monitor de Grupos
-            </div>
-            <div class="tool-status" id="ts-monitor">...</div>
+            <div class="tool-name"><span>👁️</span> Monitor de Grupos</div>
+            <div class="tool-status online" id="ts-monitor">● Online</div>
           </div>
           <div class="tool-row">
-            <div class="tool-name">
-              <span class="tool-emoji">🤖</span>
-              Bot de Remoção
-            </div>
-            <div class="tool-status" id="ts-botremove">...</div>
+            <div class="tool-name"><span>🤖</span> Bot de Remoção</div>
+            <div class="tool-status online" id="ts-botremove">● Online</div>
           </div>
           <div class="tool-row">
-            <div class="tool-name">
-              <span class="tool-emoji">🔀</span>
-              Flow Bot
-            </div>
-            <div class="tool-status" id="ts-flowbot">...</div>
-          </div>
-          <div class="tool-row">
-            <div class="tool-name">
-              <span class="tool-emoji">⚡</span>
-              Worker Cloudflare
-            </div>
-            <div class="tool-status" id="ts-worker">...</div>
-          </div>
-          <div class="tool-row">
-            <div class="tool-name">
-              <span class="tool-emoji">📊</span>
-              Google Sheets
-            </div>
-            <div class="tool-status" id="ts-sheets">...</div>
+            <div class="tool-name"><span>🔀</span> Flow Bot</div>
+            <div class="tool-status online" id="ts-flowbot">● Online</div>
           </div>
         </div>
 
-        <!-- ACESSO RÁPIDO -->
         <div class="quick-grid">
           <div class="quick-title">⚡ Acesso Rápido</div>
           <div class="quick-btns">
@@ -1171,26 +810,18 @@ body {
               Editor de Fluxos
               <span class="quick-item-arrow">→</span>
             </div>
-            <div class="quick-item" onclick="showView('config')">
-              <div class="quick-item-icon">⚙️</div>
-              Configurar URLs & APIs
-              <span class="quick-item-arrow">→</span>
-            </div>
           </div>
         </div>
 
       </div>
 
-      <!-- APPS CARDS -->
+      <!-- APP CARDS -->
       <div>
         <div class="section-header">
-          <div>
-            <div class="section-title" style="font-size:14px">Ferramentas Disponíveis</div>
-          </div>
+          <div class="section-title" style="font-size:14px">Ferramentas Disponíveis</div>
         </div>
         <div class="apps-grid">
 
-          <!-- MONITOR DE GRUPOS -->
           <div class="app-card" onclick="openApp('monitor')">
             <div class="app-card-header">
               <div class="app-icon green">👁️</div>
@@ -1199,27 +830,15 @@ body {
                 <div class="app-tagline">Wisskins #1 – #17</div>
               </div>
             </div>
-            <div class="app-desc">
-              Monitore entradas, saídas e membros ativos em tempo real em todos os grupos e comunidades Wisskins.
-            </div>
+            <div class="app-desc">Monitore entradas, saídas e membros ativos em tempo real em todos os grupos e comunidades Wisskins.</div>
             <div class="app-stats">
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-groups">—</div>
-                <div class="app-stat-lbl">Grupos</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-members">—</div>
-                <div class="app-stat-lbl">Membros</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-events">—</div>
-                <div class="app-stat-lbl">Eventos hoje</div>
-              </div>
+              <div class="app-stat"><div class="app-stat-val" id="as-groups">—</div><div class="app-stat-lbl">Grupos</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-members">—</div><div class="app-stat-lbl">Membros</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-events">—</div><div class="app-stat-lbl">Eventos hoje</div></div>
             </div>
             <button class="app-open">👁️ Abrir Monitor</button>
           </div>
 
-          <!-- BOT DE REMOÇÃO -->
           <div class="app-card" onclick="openApp('botremove')">
             <div class="app-card-header">
               <div class="app-icon amber">🤖</div>
@@ -1228,27 +847,15 @@ body {
                 <div class="app-tagline">Filtro de inativos</div>
               </div>
             </div>
-            <div class="app-desc">
-              Identifica automaticamente membros inativos e envia avisos antes de removê-los dos grupos.
-            </div>
+            <div class="app-desc">Identifica membros inativos e envia avisos antes de removê-los dos grupos.</div>
             <div class="app-stats">
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-inactive">—</div>
-                <div class="app-stat-lbl">Inativos</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-waiting">—</div>
-                <div class="app-stat-lbl">Aguardando</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-total-removed">—</div>
-                <div class="app-stat-lbl">Removidos</div>
-              </div>
+              <div class="app-stat"><div class="app-stat-val" id="as-inactive">—</div><div class="app-stat-lbl">Inativos</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-waiting">—</div><div class="app-stat-lbl">Aguardando</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-total-removed">—</div><div class="app-stat-lbl">Removidos</div></div>
             </div>
             <button class="app-open">🤖 Abrir Bot</button>
           </div>
 
-          <!-- FLOW BOT -->
           <div class="app-card" onclick="openApp('flowbot')">
             <div class="app-card-header">
               <div class="app-icon blue">🔀</div>
@@ -1257,22 +864,11 @@ body {
                 <div class="app-tagline">Automação de mensagens</div>
               </div>
             </div>
-            <div class="app-desc">
-              Crie fluxos visuais de atendimento automático para mensagens privadas no WhatsApp.
-            </div>
+            <div class="app-desc">Crie fluxos visuais de atendimento automático para mensagens privadas no WhatsApp.</div>
             <div class="app-stats">
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-flows">—</div>
-                <div class="app-stat-lbl">Fluxos</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-active-flows">—</div>
-                <div class="app-stat-lbl">Ativos</div>
-              </div>
-              <div class="app-stat">
-                <div class="app-stat-val" id="as-triggers">—</div>
-                <div class="app-stat-lbl">Gatilhos</div>
-              </div>
+              <div class="app-stat"><div class="app-stat-val" id="as-flows">—</div><div class="app-stat-lbl">Fluxos</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-active-flows">—</div><div class="app-stat-lbl">Ativos</div></div>
+              <div class="app-stat"><div class="app-stat-val" id="as-triggers">—</div><div class="app-stat-lbl">Gatilhos</div></div>
             </div>
             <button class="app-open">🔀 Abrir Flow Bot</button>
           </div>
@@ -1283,439 +879,153 @@ body {
     </div>
     <!-- fim view-overview -->
 
-
     <!-- ════════════ VIEW: APP IFRAME ════════════ -->
-    <div class="view" id="view-app" style="min-height: 100%">
-      <div class="iframe-wrapper" style="flex: 1">
+    <div class="view" id="view-app" style="min-height:100%">
+      <div class="iframe-wrapper" style="flex:1">
         <div class="iframe-topbar">
           <div class="iframe-breadcrumb">
-            <span onclick="showView('overview')" style="cursor:pointer;color:var(--muted)">Central</span>
-            <span class="crumb-sep">›</span>
+            <span onclick="showView('overview')" style="cursor:pointer">Central</span>
+            <span style="opacity:.3">›</span>
             <span class="current" id="iframe-title">Ferramenta</span>
           </div>
-          <div class="iframe-actions">
-            <button class="iframe-close-btn" onclick="showView('overview')">
-              ← Voltar ao Painel
-            </button>
-          </div>
+          <button class="iframe-close-btn" onclick="showView('overview')">← Voltar ao Painel</button>
         </div>
         <iframe id="app-frame" class="app-frame" src="about:blank" frameborder="0" allowfullscreen></iframe>
       </div>
     </div>
-    <!-- fim view-app -->
-
-
-    <!-- ════════════ VIEW: CONFIG ════════════ -->
-    <div class="view" id="view-config">
-
-      <div class="section-header">
-        <div>
-          <div class="section-title">Configurações</div>
-          <div class="section-sub">URLs das ferramentas e configurações globais</div>
-        </div>
-        <button class="btn btn-ghost" onclick="showView('overview')">← Voltar</button>
-      </div>
-
-      <div class="config-full">
-        <div class="config-tabs">
-          <div class="config-tab active" onclick="switchConfigTab('urls')">🔗 URLs das Ferramentas</div>
-          <div class="config-tab" onclick="switchConfigTab('system')">⚙️ Sistema</div>
-          <div class="config-tab" onclick="switchConfigTab('about')">ℹ️ Sobre</div>
-        </div>
-
-        <!-- ABA: URLS -->
-        <div class="config-content active" id="ctab-urls">
-          <div style="display:flex;flex-direction:column;gap:16px">
-
-            <div class="config-card" style="background:var(--bg3);border-color:var(--border)">
-              <div class="config-card-title">👁️ Monitor de Grupos</div>
-              <div class="config-card-desc">Cole a URL do seu dashboard do Monitor de Grupos (ex: Vercel, GitHub Pages).</div>
-              <div class="field-group">
-                <div class="field">
-                  <label>URL do Monitor</label>
-                  <input type="url" id="url-monitor" placeholder="https://monitor-grupos-wa.vercel.app/" value="">
-                </div>
-              </div>
-              <div class="url-preview" id="preview-monitor">—</div>
-            </div>
-
-            <div class="config-card" style="background:var(--bg3);border-color:var(--border)">
-              <div class="config-card-title">🤖 Bot de Remoção</div>
-              <div class="config-card-desc">Cole a URL do painel do Bot de Remoção de inativos.</div>
-              <div class="field-group">
-                <div class="field">
-                  <label>URL do Bot de Remoção</label>
-                  <input type="url" id="url-botremove" placeholder="https://seu-bot-remocao.vercel.app/" value="">
-                </div>
-              </div>
-              <div class="url-preview" id="preview-botremove">—</div>
-            </div>
-
-            <div class="config-card" style="background:var(--bg3);border-color:var(--border)">
-              <div class="config-card-title">🔀 Flow Bot</div>
-              <div class="config-card-desc">Cole a URL do dashboard do Flow Bot (criador de fluxos).</div>
-              <div class="field-group">
-                <div class="field">
-                  <label>URL do Flow Bot</label>
-                  <input type="url" id="url-flowbot" placeholder="https://seu-flowbot.vercel.app/" value="">
-                </div>
-              </div>
-              <div class="url-preview" id="preview-flowbot">—</div>
-            </div>
-
-            <button class="save-btn" onclick="saveURLs()">💾 Salvar Configurações</button>
-
-          </div>
-        </div>
-
-        <!-- ABA: SISTEMA -->
-        <div class="config-content" id="ctab-system">
-          <div style="display:flex;flex-direction:column;gap:16px">
-
-            <div class="config-card" style="background:var(--bg3);border-color:var(--border)">
-              <div class="config-card-title">🔑 API Keys (Opcional)</div>
-              <div class="config-card-desc">Configure chaves de API para integrar métricas diretamente neste painel.</div>
-              <div class="field-group">
-                <div class="field">
-                  <label>URL Apps Script — Monitor</label>
-                  <input type="url" id="api-monitor" placeholder="https://script.google.com/macros/s/..." value="">
-                </div>
-                <div class="field">
-                  <label>URL Apps Script — Bot Remoção</label>
-                  <input type="url" id="api-botremove" placeholder="https://script.google.com/macros/s/..." value="">
-                </div>
-                <div class="field">
-                  <label>URL Apps Script — Flow Bot</label>
-                  <input type="url" id="api-flowbot" placeholder="https://script.google.com/macros/s/..." value="">
-                </div>
-              </div>
-              <button class="save-btn" onclick="saveAPIs()">💾 Salvar APIs</button>
-            </div>
-
-            <div class="config-card" style="background:var(--bg3);border-color:var(--border)">
-              <div class="config-card-title">🔄 Atualização Automática</div>
-              <div class="config-card-desc">Define de quanto em quanto tempo o painel busca métricas das ferramentas.</div>
-              <div class="field">
-                <label>Intervalo (minutos)</label>
-                <input type="number" id="refresh-interval" value="5" min="1" max="60">
-              </div>
-              <button class="save-btn" onclick="saveSettings()">💾 Salvar</button>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- ABA: SOBRE -->
-        <div class="config-content" id="ctab-about">
-          <div style="display:flex;flex-direction:column;gap:12px;max-width:500px">
-            <div style="display:flex;align-items:center;gap:12px;padding:16px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius)">
-              <div style="width:52px;height:52px;background:var(--green);border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 0 20px #22c55e40">🎮</div>
-              <div>
-                <div style="font-size:18px;font-weight:700;letter-spacing:-0.3px">Wisskins Central</div>
-                <div style="font-size:11px;color:var(--muted);margin-top:2px">Versão 2.0 — Painel Unificado</div>
-              </div>
-            </div>
-            <p style="font-size:12px;color:var(--muted);line-height:1.7">
-              Painel central que integra todas as ferramentas de automação Wisskins em um único lugar. Acesse o Monitor de Grupos, Bot de Remoção e Flow Bot sem precisar trocar de aba.
-            </p>
-            <div style="background:var(--green-dim);border:1px solid var(--green-mid);border-radius:var(--radius-sm);padding:12px 14px;font-size:12px;color:var(--green)">
-              🎮 Para configurar, vá em <strong>URLs das Ferramentas</strong> e cole as URLs das suas ferramentas.
-            </div>
-            <div style="font-size:11px;color:var(--muted)">
-              <strong style="color:var(--text2)">Ferramentas integradas:</strong>
-              Monitor de Grupos · Bot de Remoção · Flow Bot
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-    <!-- fim view-config -->
 
   </main>
 </div>
 
-<!-- TOAST CONTAINER -->
+<!-- TOAST -->
 <div id="toast-wrap"></div>
 
 <script>
-// ─── STATE ───
-const state = {
-  urls: {
-    monitor: '',
-    botremove: '',
-    flowbot: ''
-  },
-  apis: {
-    monitor: '',
-    botremove: '',
-    flowbot: ''
-  },
-  refreshInterval: 5,
-  currentView: 'overview',
-  currentApp: null
+// ════════════════════════════════════════════════
+//  CONFIGURAÇÕES FIXAS — edite aqui se mudar URLs
+// ════════════════════════════════════════════════
+const URLS = {
+  monitor:   'https://monitor-grupos-wa.vercel.app/',
+  botremove: 'https://wisskins-botremove.vercel.app',
+  flowbot:   'https://wisskins-flows.vercel.app/',
 };
 
-// ─── INIT ───
-function init() {
-  loadFromStorage();
-  refreshOverview();
-  checkToolStatus();
-  setupInputPreviews();
-}
+const APIS = {
+  monitor:   'https://script.google.com/macros/s/AKfycbwXJ5wGrJgHPezqeotOsoYh7c3hFHtMSHFBGfYFu_Zce9sar5JZ16iXuX8Slo2XNVVCUQ/exec',
+  botremove: 'https://script.google.com/macros/s/AKfycbx3cBdC7ll4TI4ApT8nKQGk98aJOO9RloD84lIg-eh_mXYe0pMWAmQ6eVSCLmGh8mlCnA/exec',
+  flowbot:   'https://script.google.com/macros/s/AKfycbwfUovCdf-fHSdFZ09Sm7RCY5HyKE2fADZ_o_p_2zali-6C7j9B_wVZ_9H_gI_0Lxjo/exec',
+};
+// ════════════════════════════════════════════════
 
-function loadFromStorage() {
-  try {
-    const saved = JSON.parse(localStorage.getItem('wisskins_central') || '{}');
-    if (saved.urls) Object.assign(state.urls, saved.urls);
-    if (saved.apis) Object.assign(state.apis, saved.apis);
-    if (saved.refreshInterval) state.refreshInterval = saved.refreshInterval;
+const NAMES = {
+  monitor:   'Monitor de Grupos',
+  botremove: 'Bot de Remoção',
+  flowbot:   'Flow Bot',
+};
 
-    // Populate inputs
-    document.getElementById('url-monitor').value = state.urls.monitor;
-    document.getElementById('url-botremove').value = state.urls.botremove;
-    document.getElementById('url-flowbot').value = state.urls.flowbot;
-    document.getElementById('api-monitor').value = state.apis.monitor;
-    document.getElementById('api-botremove').value = state.apis.botremove;
-    document.getElementById('api-flowbot').value = state.apis.flowbot;
-    document.getElementById('refresh-interval').value = state.refreshInterval;
-
-    updatePreviews();
-  } catch(e) {}
-}
-
-function saveToStorage() {
-  localStorage.setItem('wisskins_central', JSON.stringify({
-    urls: state.urls,
-    apis: state.apis,
-    refreshInterval: state.refreshInterval
-  }));
-}
+let currentApp = null;
 
 // ─── VIEWS ───
 function showView(id) {
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   document.getElementById('view-' + id).classList.add('active');
-  state.currentView = id;
-
-  // Update sidebar active
   document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  const navEl = document.getElementById('nav-' + id);
-  if (navEl) navEl.classList.add('active');
-
-  if (id !== 'app' && state.currentApp) {
-    state.currentApp = null;
-  }
+  const nav = document.getElementById('nav-' + id);
+  if (nav) nav.classList.add('active');
 }
 
 function openApp(appName) {
-  const urls = {
-    monitor: state.urls.monitor,
-    botremove: state.urls.botremove,
-    flowbot: state.urls.flowbot
-  };
-  const names = {
-    monitor: 'Monitor de Grupos',
-    botremove: 'Bot de Remoção',
-    flowbot: 'Flow Bot'
-  };
+  const url = URLS[appName];
+  if (!url) { toast('URL não configurada para ' + NAMES[appName], 'err'); return; }
 
-  const url = urls[appName];
-
-  if (!url) {
-    toast('⚠️ Configure a URL de "' + names[appName] + '" nas Configurações!', 'err');
-    showView('config');
-    return;
-  }
-
-  state.currentApp = appName;
-  document.getElementById('iframe-title').textContent = names[appName];
+  currentApp = appName;
+  document.getElementById('iframe-title').textContent = NAMES[appName];
   document.getElementById('app-frame').src = url;
-
-  // Update sidebar
-  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  const navEl = document.getElementById('nav-' + appName);
-  if (navEl) navEl.classList.add('active');
 
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   document.getElementById('view-app').classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  const nav = document.getElementById('nav-' + appName);
+  if (nav) nav.classList.add('active');
 
-  toast('Carregando ' + names[appName] + '...', 'info');
+  toast('Carregando ' + NAMES[appName] + '...', 'info');
 }
 
-// ─── OVERVIEW ───
-function refreshOverview() {
-  // Dados simulados/fallback — integra com APIs reais se configuradas
-  const hasMonitorAPI = !!state.apis.monitor;
-  const hasBotAPI = !!state.apis.botremove;
-  const hasFlowAPI = !!state.apis.flowbot;
-
-  if (hasMonitorAPI) {
-    fetchMonitorData();
-  } else {
-    setStatPlaceholders();
-  }
-
-  if (hasBotAPI) {
-    fetchBotData();
-  }
-
-  if (hasFlowAPI) {
-    fetchFlowData();
-  }
-
-  checkToolStatus();
-}
-
-function setStatPlaceholders() {
-  // Usa valores padrão quando APIs não configuradas
-  document.getElementById('stat-groups').textContent = state.urls.monitor ? '—' : 'N/C';
-  document.getElementById('stat-groups-sub').textContent = state.urls.monitor ? 'Configure a API para métricas' : 'URL não configurada';
-  document.getElementById('stat-members').textContent = state.urls.botremove ? '—' : 'N/C';
-  document.getElementById('stat-members-sub').textContent = 'Configure as APIs';
-  document.getElementById('stat-removed').textContent = state.urls.botremove ? '—' : 'N/C';
-  document.getElementById('stat-removed-sub').textContent = 'Inativos detectados';
-  document.getElementById('stat-flows').textContent = state.urls.flowbot ? '—' : 'N/C';
-  document.getElementById('stat-flows-sub').textContent = 'Fluxos ativos';
-
-  document.getElementById('as-groups').textContent = state.urls.monitor ? '—' : 'N/C';
-  document.getElementById('as-members').textContent = '—';
-  document.getElementById('as-events').textContent = '—';
-  document.getElementById('as-inactive').textContent = '—';
-  document.getElementById('as-waiting').textContent = '—';
-  document.getElementById('as-total-removed').textContent = '—';
-  document.getElementById('as-flows').textContent = '—';
-  document.getElementById('as-active-flows').textContent = '—';
-  document.getElementById('as-triggers').textContent = '—';
+// ─── MÉTRICAS ───
+async function refreshOverview() {
+  fetchBotData();
+  fetchFlowData();
+  fetchMonitorData();
 }
 
 async function fetchMonitorData() {
   try {
-    const url = state.apis.monitor + '?action=getStats';
-    const res = await fetch(url, { signal: AbortSignal.timeout(5000) });
+    const res = await fetch(APIS.monitor + '?action=getStats', { signal: AbortSignal.timeout(6000) });
     const data = await res.json();
-    if (data && data.grupos !== undefined) {
-      document.getElementById('stat-groups').textContent = data.grupos || '—';
-      document.getElementById('stat-members').textContent = data.totalMembros || '—';
-      document.getElementById('as-groups').textContent = data.grupos || '—';
-      document.getElementById('as-members').textContent = data.totalMembros || '—';
-      document.getElementById('as-events').textContent = data.eventosHoje || '—';
+    if (data) {
+      document.getElementById('stat-groups').textContent   = data.grupos        || '—';
+      document.getElementById('stat-members').textContent  = data.totalMembros  || '—';
+      document.getElementById('as-groups').textContent     = data.grupos        || '—';
+      document.getElementById('as-members').textContent    = data.totalMembros  || '—';
+      document.getElementById('as-events').textContent     = data.eventosHoje   || '—';
+      setStatus('ts-monitor', true);
     }
-  } catch(e) {
-    // silently fail
-  }
+  } catch(e) { setStatus('ts-monitor', false); }
 }
 
 async function fetchBotData() {
   try {
-    const url = state.apis.botremove + '?action=getStats';
-    const res = await fetch(url, { signal: AbortSignal.timeout(5000) });
+    const res = await fetch(APIS.botremove + '?action=getDados', { signal: AbortSignal.timeout(6000) });
     const data = await res.json();
     if (data) {
-      document.getElementById('stat-removed').textContent = data.inativos || '—';
-      document.getElementById('as-inactive').textContent = data.inativos || '—';
-      document.getElementById('as-waiting').textContent = data.aguardando || '—';
-      document.getElementById('as-total-removed').textContent = data.removidos || '—';
+      const inativos  = (data.membros  || []).filter(m => {
+        if (!m.ultimaMsg) return false;
+        const d = parseDate(m.ultimaMsg);
+        if (!d) return false;
+        return (new Date() - d) > 7 * 24 * 60 * 60 * 1000;
+      }).length;
+      const aguardando = (data.avisos || []).filter(a => a.status === 'aguardando').length;
+      const removidos  = (data.historico || []).length;
+
+      document.getElementById('stat-removed').textContent    = inativos;
+      document.getElementById('as-inactive').textContent     = inativos;
+      document.getElementById('as-waiting').textContent      = aguardando;
+      document.getElementById('as-total-removed').textContent = removidos;
+      setStatus('ts-botremove', true);
     }
-  } catch(e) {}
+  } catch(e) { setStatus('ts-botremove', false); }
 }
 
 async function fetchFlowData() {
   try {
-    const url = state.apis.flowbot + '?action=getStats';
-    const res = await fetch(url, { signal: AbortSignal.timeout(5000) });
+    const res = await fetch(APIS.flowbot + '?action=getFluxos', { signal: AbortSignal.timeout(6000) });
     const data = await res.json();
-    if (data) {
-      document.getElementById('stat-flows').textContent = data.fluxos || '—';
-      document.getElementById('as-flows').textContent = data.fluxos || '—';
-      document.getElementById('as-active-flows').textContent = data.ativos || '—';
-      document.getElementById('as-triggers').textContent = data.gatilhos || '—';
+    if (data && data.fluxos) {
+      const total  = data.fluxos.length;
+      const ativos = data.fluxos.filter(f => f.ativo === 'true').length;
+
+      document.getElementById('stat-flows').textContent      = ativos;
+      document.getElementById('as-flows').textContent        = total;
+      document.getElementById('as-active-flows').textContent = ativos;
+      document.getElementById('as-triggers').textContent     = total;
+      setStatus('ts-flowbot', true);
     }
-  } catch(e) {}
+  } catch(e) { setStatus('ts-flowbot', false); }
 }
 
-function checkToolStatus() {
-  const checks = [
-    { id: 'ts-monitor', url: state.urls.monitor, api: state.apis.monitor },
-    { id: 'ts-botremove', url: state.urls.botremove, api: state.apis.botremove },
-    { id: 'ts-flowbot', url: state.urls.flowbot, api: state.apis.flowbot },
-    { id: 'ts-worker', url: '', api: '' },
-    { id: 'ts-sheets', url: '', api: '' }
-  ];
-
-  checks.forEach(({ id, url, api }) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-
-    if (id === 'ts-worker' || id === 'ts-sheets') {
-      el.className = 'tool-status config';
-      el.innerHTML = '⚙ Configurar';
-      return;
-    }
-
-    if (!url && !api) {
-      el.className = 'tool-status config';
-      el.innerHTML = '⚙ Configurar';
-    } else {
-      el.className = 'tool-status online';
-      el.innerHTML = '● Online';
-    }
-  });
+function parseDate(str) {
+  if (!str) return null;
+  const m = str.match(/(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2})/);
+  if (m) return new Date(`${m[3]}-${m[2]}-${m[1]}T${m[4]}:${m[5]}:00`);
+  const d = new Date(str);
+  return isNaN(d) ? null : d;
 }
 
-// ─── CONFIG ───
-function saveURLs() {
-  state.urls.monitor = document.getElementById('url-monitor').value.trim();
-  state.urls.botremove = document.getElementById('url-botremove').value.trim();
-  state.urls.flowbot = document.getElementById('url-flowbot').value.trim();
-  saveToStorage();
-  updatePreviews();
-  checkToolStatus();
-  toast('URLs salvas com sucesso!', 'ok');
-}
-
-function saveAPIs() {
-  state.apis.monitor = document.getElementById('api-monitor').value.trim();
-  state.apis.botremove = document.getElementById('api-botremove').value.trim();
-  state.apis.flowbot = document.getElementById('api-flowbot').value.trim();
-  saveToStorage();
-  toast('APIs salvas! Métricas serão carregadas.', 'ok');
-  refreshOverview();
-}
-
-function saveSettings() {
-  state.refreshInterval = parseInt(document.getElementById('refresh-interval').value) || 5;
-  saveToStorage();
-  toast('Configurações salvas!', 'ok');
-}
-
-function setupInputPreviews() {
-  ['monitor', 'botremove', 'flowbot'].forEach(key => {
-    const input = document.getElementById('url-' + key);
-    if (input) {
-      input.addEventListener('input', () => {
-        const val = input.value.trim();
-        const preview = document.getElementById('preview-' + key);
-        if (preview) preview.textContent = val || '—';
-      });
-    }
-  });
-}
-
-function updatePreviews() {
-  ['monitor', 'botremove', 'flowbot'].forEach(key => {
-    const preview = document.getElementById('preview-' + key);
-    if (preview) preview.textContent = state.urls[key] || '—';
-    const input = document.getElementById('url-' + key);
-    if (input) input.value = state.urls[key] || '';
-  });
-}
-
-function switchConfigTab(tab) {
-  document.querySelectorAll('.config-tab').forEach(t => t.classList.remove('active'));
-  document.querySelectorAll('.config-content').forEach(c => c.classList.remove('active'));
-  event.target.classList.add('active');
-  document.getElementById('ctab-' + tab).classList.add('active');
+function setStatus(id, online) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.className = 'tool-status ' + (online ? 'online' : 'offline');
+  el.innerHTML = online ? '● Online' : '○ Offline';
 }
 
 // ─── TOAST ───
@@ -1729,7 +1039,7 @@ function toast(msg, type = 'ok') {
 }
 
 // ─── BOOT ───
-init();
+refreshOverview();
 </script>
 </body>
 </html>
